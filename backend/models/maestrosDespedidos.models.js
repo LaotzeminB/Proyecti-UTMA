@@ -1,6 +1,3 @@
-//nombre edad sueldo materia
-// nombre apellido calificacion
-
 import { Schema, model } from "mongoose"
 
 const Esquema = new Schema({
